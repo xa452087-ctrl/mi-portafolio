@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff0f6;
+  color: #4a2040;
+  transition: 0.3s;
+}
+
+header {
+  background: #d63384;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+nav {
+  background: #ad1457;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  color: #c2185b;
+}
+
+.proyecto {
+  background: #ffd6e8;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.proyecto h3 {
+  color: #ad1457;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #c2185b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px 5px;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #880e4f;
+}
+
+#mensaje {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #ffd6e8;
+}
+
+/* Modo oscuro */
+
+.modo-oscuro {
+  background: #2b1724;
+  color: #fce4ec;
+}
+
+.modo-oscuro section h2 {
+  color: #f48fb1;
+}
+
+.modo-oscuro .proyecto {
+  background: #4a2639;
+}
+
+.modo-oscuro .proyecto h3 {
+  color: #f48fb1;
+}
+
+footer {
+  background: #880e4f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
